@@ -1,0 +1,8 @@
+interface:
+  display_name: "AI Database Agent Builder"
+  short_description: "Build 26ai agent starter packages"
+  brand_color: "#C74634"
+  default_prompt: "Use $ai-database-agent-builder to create AI agents for my Oracle AI Database 26ai environment. My business challenge is..."
+
+policy:
+  allow_implicit_invocation: true
